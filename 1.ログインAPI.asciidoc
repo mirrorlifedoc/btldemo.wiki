@@ -1,3 +1,2 @@
 http://192.168.50.40:8080/fss/welcome!login.sv
-引数：https://github.com/mirrorlifedoc/btldemo/wiki/_new
 userId=system&password=111111
