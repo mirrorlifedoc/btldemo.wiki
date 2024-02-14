@@ -1,2 +1,8 @@
 http://192.168.50.40:8080/fss/welcome!login.sv
 userId=system&password=111111
+
+結果：
+{
+  "loginResult": true,
+  "errors": []
+}
